@@ -1,0 +1,12 @@
+bin/
+obj/
+src/bin/
+src/obj/
+publish/
+shots/
+*.txt
+*.m612bak
+.claude/
+CLAUDE.md
+.vs/
+*.user
